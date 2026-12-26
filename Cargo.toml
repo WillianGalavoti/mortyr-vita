@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["mortyr-formats", "mortyr-tools", "mortyr-engine", "mortyr-pc"]
+
+[workspace.package]
+edition = "2021"
+version = "1.1.0"
+license = "GPL-3.0-or-later"
+
+# Testes rapidos sem perder as conferencias de estouro e de limites.
+[profile.dev]
+opt-level = 2

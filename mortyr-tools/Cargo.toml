@@ -1,0 +1,14 @@
+[package]
+name = "mortyr-tools"
+description = "Ferramentas de linha de comando para os dados do Mortyr"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mortyr-tools"
+path = "src/main.rs"
+
+[dependencies]
+mortyr-formats = { path = "../mortyr-formats" }
+png = "0.17"

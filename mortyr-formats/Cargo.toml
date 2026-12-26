@@ -1,0 +1,8 @@
+[package]
+name = "mortyr-formats"
+description = "Leitores puros dos formatos de dados do Mortyr (1999), sem dependencia de plataforma"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

@@ -1,0 +1,26 @@
+[package]
+name = "mortyr-pc"
+description = "Port do Mortyr para PC e PS Vita (SDL2 + OpenGL ES 2.0)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mortyr-pc"
+path = "src/main.rs"
+
+[dependencies]
+mortyr-formats = { path = "../mortyr-formats" }
+mortyr-engine = { path = "../mortyr-engine" }
+sdl2 = "0.37"
+gl = "0.14"
+png = "0.17"
+
+# Pacote do PS Vita (empacotar-vita.ps1).
+[package.metadata.vita]
+title_id = "MRTY00001"
+title_name = "MORTYR port"
+assets = "vita"
+build_std = "std,panic_abort"
+# Sem "-s": o vitaGL carrega ur0:data/libshacccg.suprx, fora do alcance de um programa "safe".
+vita_make_fself_flags = []

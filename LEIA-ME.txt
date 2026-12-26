@@ -1,0 +1,67 @@
+MORTYR 2093-1944 - port para PC, versão 1.1 (Windows, OpenGL ES 2.0 / SDL2)
+==============================================================================
+
+Este pacote NAO traz nenhum dado do jogo. Voce precisa do CD original
+(Mortyr 2093-1944, Mirage/Interplay, 1999).
+
+1. Instalação
+-------------
+- Copie para esta pasta (a do mortyr.exe) o arquivo MAIN.HAL do CD.
+  Ele fica na pasta Data do CD ou do jogo instalado.
+- Opcional: copie também os vídeos da mesma pasta Data (HD.AVI, MIRAGE.AVI,
+  INTRO.AVI, OUTRO.AVI e Interplay.avi). Eles tocam na abertura e no fim.
+- Outra opção: deixe o MAIN.HAL onde está e ponha o caminho no mortyr.cfg,
+  na linha:
+      hal = D:\Data\MAIN.HAL
+  Os vídeos são procurados na mesma pasta do MAIN.HAL.
+- Execute mortyr.exe. Se faltar o VCRUNTIME140.dll, instale o "Microsoft
+  Visual C++ Redistributable" (x64). O jogo abre nos vídeos (qualquer tecla pula) e depois
+  no menu.
+
+2. Controles (padrão; troque em options > customize controls)
+-------------------------------------------------------------
+  W A S D / setas    andar e andar de lado
+  mouse              olhar
+  botão esquerdo     atirar        botão direito / X   chutar
+  Espaço             pular         C                   agachar
+  Shift              andar devagar (o jogo corre por padrão)
+  V                  mochila voadora (com ela ligada)
+  1 a 9 / roda       trocar de arma
+  Enter              usar item     [ ]                 item anterior / seguinte
+  Tab                zoom (aperte de novo para voltar)
+  Backspace          tipo da mira (4 opções)
+  L N I J            lanterna, visão noturna, infravermelho, mochila
+  Esc                menu (pausa, gravar, carregar, opções, sair)
+  F12                print da tela (pasta prints)
+
+  Controle (Xbox ou compatível): analógico esquerdo anda e o direito olha;
+  RT atira e LT chuta; A pula, B agacha, X usa o item, Y troca de arma;
+  LB/RB trocam de item; direcional para cima dá zoom; Start abre o menu.
+
+3. Arquivos que o jogo cria nesta pasta
+---------------------------------------
+  mortyr.cfg    opções (o menu reescreve; pode editar à mão). Em máquina
+                lenta, "reflexos = nao" desliga os pisos espelhados.
+                  mira = fixa ou original (segue o ponto de impacto)
+                  zoom = rapido ou original (aos poucos, até 16 vezes)
+                  zoom_maximo = 9.6 (de 2 a 16; só no zoom rapido)
+                No menu: options > crosshair, tecla Enter.
+  saves\        jogos gravados (jogo00.sav .. jogo11.sav)
+  prints\       prints da tela
+
+4. Limitações conhecidas
+------------------------
+- Os jogos gravados do Mortyr original (gameNN.sav) não são lidos. O formato
+  do port refaz a partida a partir do começo do nível e só vale para a mesma
+  versão do mortyr.exe.
+- Multijogador não está no port. Em "advanced options", os itens riscados
+  não existem no port.
+- "parental lock" tira o sangue. Esqueceu a senha? Apague a linha "senha"
+  do mortyr.cfg.
+
+5. Licença
+----------
+Projeto de fãs, não oficial, sem ligação com os donos dos direitos do jogo.
+Programa livre, sob a GPL-3.0 (LICENSE.txt), sem nenhuma garantia.
+Código-fonte: https://github.com/conweb/mortyr-vita
+Avisos do SDL2 e das outras bibliotecas: THIRD-PARTY-LICENSES.md e licenses\.

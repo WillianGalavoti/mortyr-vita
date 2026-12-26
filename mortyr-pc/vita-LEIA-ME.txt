@@ -1,0 +1,37 @@
+MORTYR port 1.1 - PS VITA
+
+Projeto de fas, nao oficial. Nao traz nenhum dado do jogo: voce precisa do CD original.
+
+Precisa de um Vita desbloqueado (HENkaku/Enso), do VitaShell e do MAIN.HAL do seu CD.
+
+1. No Vita: Configuracoes > HENkaku Settings > ative "Enable Unsafe Homebrew".
+2. libshacccg.suprx: instale o ShaRKBR33D, abra uma vez e siga a tela. Ele deixa o arquivo em ur0:data.
+   Muitos jogos portados ja pedem isso; se voce ja tem, pule.
+3. Copie o MAIN.HAL (pasta Data do CD) para ux0:data/mortyr/
+   Os videos .AVI da mesma pasta sao opcionais.
+4. Copie o mortyr.vpk para o Vita e instale pelo VitaShell. Aceite o aviso de permissoes.
+5. Abra a bolha "MORTYR port".
+
+BOTOES
+  Analogico esquerdo  andar (inclinar pouco = devagar)
+  Analogico direito   olhar
+  R                   atirar
+  L                   zoom
+  Cruz                pular / confirmar / fechar papel
+  Circulo             agachar / voltar
+  Quadrado            usar item
+  Triangulo           chute
+  Cima, baixo         trocar arma
+  Esquerda, direita   escolher item
+  Select              lanterna
+  Start               menu
+
+SE DER ERRADO
+  Abra uma issue em https://github.com/conweb/mortyr-vita com o ux0:data/mortyr/log.txt e diga ate onde foi.
+  Para testar so a leitura e as regras, sem imagem: crie um arquivo vazio
+  ux0:data/mortyr/teste.txt, abra o jogo (ele fecha sozinho) e mande o log.txt.
+  Depois apague o teste.txt.
+
+LICENCA
+  Programa livre, sob a GPL-3.0, sem garantia. Os textos estao dentro do pacote:
+  LICENSE.txt, THIRD-PARTY-LICENSES.md e licenses/.

@@ -1,0 +1,61 @@
+# Build
+/target/
+**/target/
+
+# Dados do jogo: NUNCA versionar (o jogador fornece os proprios arquivos)
+*.HAL
+*.hal
+*.AVI
+*.avi
+*.sav
+*.SAV
+*.dem
+*.DEM
+*.set
+*.SET
+*.std
+*.STD
+*.bmp
+*.BMP
+*.pal
+*.PAL
+*.pap
+*.PAP
+*.wav
+*.WAV
+*.obb
+*.OBB
+*.ant
+*.ANT
+*.lam
+*.LAM
+*.lem
+*.LEM
+*.way
+*.WAY
+*.raw
+*.RAW
+*.png
+extraido/
+dados/
+data/
+Data/
+CD-original/
+
+# Editores / SO
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Dependencias nativas baixadas (SDL2 etc.); ver docs/03-mapas.md
+/third_party/
+
+# Saida dos empacotadores e VitaSDK local
+/release/
+/vitasdk/
+/vitasdk-baixados/
+
+# A unica imagem do repositorio: desenhada por mortyr-pc/vita-imagens.py
+!/mortyr-pc/vita/sce_sys/icon0.png
+!/mortyr-pc/vita/sce_sys/livearea/contents/*.png
